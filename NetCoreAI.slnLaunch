@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "NetCoreAI.Project1_ApiDemo\\NetCoreAI.Project1_ApiDemo.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "NetCoreAI.Project2_ApiConsumeUI\\NetCoreAI.Project2_ApiConsumeUI.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

@@ -50,16 +50,16 @@ namespace NetCoreAI.Project1_ApiDemo.Controllers
         [HttpDelete]
         // DELETE /api/customers?id=1 → belirli müşteriyi siler.
 
+        [HttpDelete]
         public IActionResult DeleteCustomer(int id)
         {
             var value = _context.Customers.Find(id);
-            // Verilen id'ye göre müşteri bulur.
+
+            if (value == null)
+                return NotFound("Müşteri bulunamadı.");
 
             _context.Customers.Remove(value);
-            // Bulunan müşteriyi siler.
-
             _context.SaveChanges();
-            // Değişikliği veritabanına işler.
 
             return Ok("Müşteri Silme İşlemi Başarıyla Tamamlandı.");
         }
